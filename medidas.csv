@@ -1102,3 +1102,93 @@ CP272362;Vestido Midi Liso Drapeado;busto;0-84;85-89;90-94;95-100;101-999
 CP272383.C;Coordenado Top e Calça;busto;0-84;85-89;90-94;95-100;101-999
 CP272383.C;Coordenado Top e Calça;cintura;0-70;71-78;79-86;87-94;95-999
 CP272383.C;Coordenado Top e Calça;quadril;0-92;93-98;99-106;107-114;115-999
+CSV261162;Vestido Bordado;busto;0-84;85-89;90-94;95-100;101-999
+CSRV260007;Gola Polo Retilinea;busto;0-84;85-89;90-94;95-100;101-999
+CSV261040;Vestido Midi Torçoes;busto;0-84;85-89;90-94;95-100;101-999
+CSV261151;Vestido Linho Básico;busto;0-84;85-89;90-94;95-100;101-999
+CSV261160.1;Regata Bordada;busto;0-84;85-89;90-94;95-100;101-999
+CSV261163;Saia de Tricoline;cintura;0-66;67-73;74-80;81-88;89-999
+CSV261167;Vestido Tricoline;busto;0-84;85-89;90-94;95-100;101-999
+CSV261168;Macacão Alfaiataria;busto;0-84;85-89;90-94;95-100;101-999
+CSV261169;Vestido Leve;busto;0-84;85-89;90-94;95-100;101-999
+CSV261173.2;Calça Reta;cintura;0-70;71-78;79-86;87-94;95-999
+CSV261173.2;Calça Reta;quadril;0-92;93-98;99-106;107-114;115-999
+CSV261175.1;Colete Alfaiataria;busto;0-84;85-89;90-94;95-100;101-999
+CSV261175.2;Calça Reta;cintura;0-66;67-73;74-80;81-88;89-999
+CSV261175.2;Calça Reta;quadril;0-92;93-98;99-106;107-114;115-999
+CSV261185.2;Calça Listras;cintura;0-70;71-78;79-86;87-94;95-999
+CSV261185.2;Calça Listras;quadril;0-92;93-98;99-106;107-114;115-999
+CSV261191;Blusa Babados;busto;0-84;85-89;90-94;95-100;101-999
+CSV261195.1;Camisa Manga Longa com Cinto;busto;0-84;85-89;90-94;95-100;101-999
+CSV261198.1;Camisa Lisa Transpassada;busto;0-84;85-89;90-94;95-100;101-999
+CSV261202.1;Blusa Decote V com Faixa;busto;0-84;85-89;90-94;95-100;101-999
+CSV261206.1;Blusa de Alça com Babado;busto;0-84;85-89;90-94;95-100;101-999
+CSV261206.2;Calça Cenoura com Prega;cintura;0-70;71-78;79-86;87-94;95-999
+CSV261206.2;Calça Cenoura com Prega;quadril;0-92;93-98;99-106;107-114;115-999
+CSV261209;Saia Midi com Faixa;cintura;0-66;67-73;74-80;81-88;89-999
+CSV261210;Blusa Manga Longa Ombro Deslocado;busto;0-84;85-89;90-94;95-100;101-999
+CSV261211;Vestido Midi com Alça Torcida;busto;0-84;85-89;90-94;95-100;101-999
+CSV261212;Blusa de Alça Alongada;busto;0-84;85-89;90-94;95-100;101-999
+CSV261213;Vestido Longo Flúido;busto;0-84;85-89;90-94;95-100;101-999
+CSV261214;Calça Wide Lisa;cintura;0-66;67-73;74-80;81-88;89-999
+CSV261214;Calça Wide Lisa;quadril;0-92;93-98;99-106;107-114;115-999
+CSV261215;Vestido Midi com Faixa;busto;0-84;85-89;90-94;95-100;101-999
+CSV261218;Camisa Transpassada Listrada;busto;0-84;85-89;90-94;95-100;101-999
+CSV261221;Camisa Manga Longa Textura;busto;0-84;85-89;90-94;95-100;101-999
+CSV261222.1;Regata Alongada Bicolor;busto;0-84;85-89;90-94;95-100;101-999
+CSV261222.2;Calça Wide Bicolor;cintura;0-66;67-73;74-80;81-88;89-999
+CSV261222.2;Calça Wide Bicolor;quadril;0-92;93-98;99-106;107-114;115-999
+CSV261225.2;Calça Wide com Amarração Barra;cintura;0-70;71-78;79-86;87-94;95-999
+CSV261225.2;Calça Wide com Amarração Barra;quadril;0-92;93-98;99-106;107-114;115-999
+CSV261227;Regata Basica;busto;0-84;85-89;90-94;95-100;101-999
+CSV261228;Vestido Tricoline Alça;busto;0-84;85-89;90-94;95-100;101-999
+CSV261230.2;Calça Reta com Amarração;cintura;0-70;71-78;79-86;87-94;95-999
+CSV261230.2;Calça Reta com Amarração;quadril;0-92;93-98;99-106;107-114;115-999
+CSV261232;Short Alfaiataria com Prega;cintura;0-66;67-73;74-80;81-88;89-999
+CSV261232;Short Alfaiataria com Prega;quadril;0-92;93-98;99-106;107-114;115-999
+CSV261234;Vestido Midi Manga Curta com Faixa;busto;0-84;85-89;90-94;95-100;101-999
+CSV261235.1;Blusa Assiméteica Mg 3/4;busto;0-84;85-89;90-94;95-100;101-999
+CSV261237;Vestido Midi de Alça Assimétrico;busto;0-84;85-89;90-94;95-100;101-999
+CSV261238.1;Camisa Manga Longa;busto;0-84;85-89;90-94;95-100;101-999
+CSV261238.2;Calça Pijama com Elástico;cintura;0-70;71-78;79-86;87-94;95-999
+CSV261238.2;Calça Pijama com Elástico;quadril;0-92;93-98;99-106;107-114;115-999
+CSV261262.1;Blusa com Botões;busto;0-84;85-89;90-94;95-100;101-999
+CSV261262.2;Calça Linho com Bolsos;cintura;0-66;67-73;74-80;81-88;89-999
+CSV261262.2;Calça Linho com Bolsos;quadril;0-92;93-98;99-106;107-114;115-999
+CSV261263;Vestido Bicolor;busto;0-84;85-89;90-94;95-100;101-999
+CSV261265;Vestido Bordado com Cinto;busto;0-84;85-89;90-94;95-100;101-999
+CSV261266.1;Blusa Linho com Vivos Constrastantes;busto;0-84;85-89;90-94;95-100;101-999
+CSV261266.2;Calça com Vivos Contrastantes;cintura;0-70;71-78;79-86;87-94;95-999
+CSV261266.2;Calça com Vivos Contrastantes;quadril;0-92;93-98;99-106;107-114;115-999
+CSV261268.1;Camisa Tricoline Manga Curta;busto;0-84;85-89;90-94;95-100;101-999
+CSV261268.2;Bermuda Alongada com Elástico;cintura;0-70;71-78;79-86;87-94;95-999
+CSV261268.2;Bermuda Alongada com Elástico;quadril;0-92;93-98;99-106;107-114;115-999
+CSV261270;Vestido Tricoline;busto;0-84;85-89;90-94;95-100;101-999
+CSV261274;Saia Linho de Alfaiataria;cintura;0-66;67-73;74-80;81-88;89-999
+CSV261276;Macacão Curto Flúido;busto;0-84;85-89;90-94;95-100;101-999
+CSV261278;Blusa Básica;busto;0-84;85-89;90-94;95-100;101-999
+CSV261280;Calça Alfaiataria;cintura;0-70;71-78;79-86;87-94;95-999
+CSV261280;Calça Alfaiataria;quadril;0-92;93-98;99-106;107-114;115-999
+CSV261281;Vestido Chemise Detalhado;busto;0-84;85-89;90-94;95-100;101-999
+CSV261282.1;Blusa Manga Fofa com Botões;busto;0-84;85-89;90-94;95-100;101-999
+CSV261282.2;Calça Alfaiataria com Bolsos;cintura;0-66;67-73;74-80;81-88;89-999
+CSV261282.2;Calça Alfaiataria com Bolsos;quadril;0-92;93-98;99-106;107-114;115-999
+CSV261286.2;Calça de Onça;cintura;0-70;71-78;79-86;87-94;95-999
+CSV261286.2;Calça de Onça;quadril;0-92;93-98;99-106;107-114;115-999
+CSV261288;Regata Alfaiatada;busto;0-84;85-89;90-94;95-100;101-999
+CSV261293;Vestido Reto;busto;0-84;85-89;90-94;95-100;101-999
+CSV261295.1;Regata Alongada;busto;0-84;85-89;90-94;95-100;101-999
+CSV261303.2;Calça Alfaiataria;cintura;0-66;67-73;74-80;81-88;89-999
+CSV261303.2;Calça Alfaiataria;quadril;0-92;93-98;99-106;107-114;115-999
+CSV261312;Vestido Marias;busto;0-84;85-89;90-94;95-100;101-999
+CSV261315.2;Calça Tela;cintura;0-70;71-78;79-86;87-94;95-999
+CSV261315.2;Calça Tela;quadril;0-92;93-98;99-106;107-114;115-999
+CSV261319;Saia Alfaiataria;cintura;0-66;67-73;74-80;81-88;89-999
+CSV261321;Vestido Midi com Gola Alta;busto;0-84;85-89;90-94;95-100;101-999
+CSV261331;Regata Bicolor;busto;0-84;85-89;90-94;95-100;101-999
+CSV261335;Short Esportivo com Det Listra;cintura;0-70;71-78;79-86;87-94;95-999
+CSV261335;Short Esportivo com Det Listra;quadril;0-92;93-98;99-106;107-114;115-999
+CSV261336.1;Camisa Manga Longa Cojm Amarração;busto;0-84;85-89;90-94;95-100;101-999
+CSV261341;Vestido Midi Camadas Liso;busto;0-84;85-89;90-94;95-100;101-999
+CSV261347;Saia Midi Babados;cintura;0-66;67-73;74-80;81-88;89-999
+CSV261348;Vestido Midi com Amarração;busto;0-84;85-89;90-94;95-100;101-999
