@@ -1222,3 +1222,20 @@ CRV260078;Vestido Longo Frente Única;busto;0-84;85-89;90-94;95-100;101-999
 REST1968.1;Blusa Manga Curta com Detalhe em Amarração;busto;0-84;85-89;90-94;95-100;101-999
 REST1968.2;Calça Reta com Cós Assimétrico;cintura;0-66;67-73;74-80;81-88;89-999
 REST1968.2;Calça Reta com Cós Assimétrico;quadril;0-92;93-98;99-106;107-114;115-999
+REST2027;Saia Longa com Bolsos;cintura;0-66;67-73;74-80;81-88;89-999
+REST2028.1;Blusa com Detalhe de Pespontos;busto;0-84;85-89;90-94;95-999;
+REST2028.2;Calça Reta com Bolsos;cintura;0-70;71-78;79-86;87-999;
+REST2028.2;Calça Reta com Bolsos;quadril;0-92;93-98;99-106;107-999;
+REST2031;Calça de Renda;cintura;0-70;71-78;79-86;87-999;
+REST2031;Calça de Renda;quadril;0-92;93-98;99-106;107-999;
+REST2037;Vestido Longo de Alças;busto;0-84;85-89;90-94;95-999;
+REST2038;Blusa Halter Gola Degagê;busto;0-84;85-89;90-94;95-999;
+REST2041;Vestido Chemise Midi com Lenço;busto;0-84;85-89;90-94;95-100;101-999
+REST2044;Short Linho com Prega;cintura;0-66;67-73;74-80;81-88;89-999
+REST2044;Short Linho com Prega;quadril;0-92;93-98;99-106;107-114;115-999
+REST2046.1;Blusa Monoalça com Detalhe em Assimetria;busto;;0-89;90-94;95-999;
+REST2046.2;Calça Básica com Cós de Elástico;cintura;;0-78;79-86;87-999;
+REST2046.2;Calça Básica com Cós de Elástico;quadril;;0-98;99-106;107-999;
+REST2049.1;Camisa Manga Curta;busto;;0-89;90-94;95-100;101-999
+REST2049.2;Calça Básica com Cós de Elástico e Lenço;cintura;;0-78;79-86;87-94;95-999
+REST2049.2;Calça Básica com Cós de Elástico e Lenço;quadril;;0-98;99-106;107-114;115-999
