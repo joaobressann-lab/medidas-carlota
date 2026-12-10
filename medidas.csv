@@ -1239,3 +1239,33 @@ REST2046.2;Calça Básica com Cós de Elástico;quadril;;0-98;99-106;107-999;
 REST2049.1;Camisa Manga Curta;busto;;0-89;90-94;95-100;101-999
 REST2049.2;Calça Básica com Cós de Elástico e Lenço;cintura;;0-78;79-86;87-94;95-999
 REST2049.2;Calça Básica com Cós de Elástico e Lenço;quadril;;0-98;99-106;107-114;115-999
+REST2026;Blusa Peplum Listrada;busto;0-84;85-89;90-94;95-100;101-999
+REST2025;Vestido Longo de Alças com Maria;busto;0-84;85-89;90-94;95-100;101-999
+REST2024;Calça Wide com Bolso Cargo;cintura;0-66;67-73;74-80;81-999;
+REST2023;Blusa Peplum sem Manga;busto;0-84;85-89;90-94;95-999;
+REST2021.1;Blusa de Tule;busto;0-84;85-89;90-94;95-999;
+REST2015.1;Camisa de Linho;busto;0-84;85-89;90-94;95-100;101-999
+REST2015.2;Calça Ampla de Linho;quadril;0-92;93-98;99-106;107-114;115-999
+REST1990;Vestido Longo Recorte Pespontado;busto;0-84;85-89;90-94;95-100;101-999
+REST1988.1;Top Peplum Lateral;busto;0-84;85-89;90-94;95-999;
+REST1988.2;Calça Cigarrete;cintura;0-66;67-73;74-80;81-999;
+REST1987;Vestido Longo com Detalhe em Torcido;busto;0-84;85-89;90-94;95-100;101-999
+REST1977;Camisa com Babados e Manga Franzida;busto;0-84;85-89;90-94;95-999;
+REST1976.1;Camisa Básica Manga Curta;busto;0-84;85-89;90-94;95-100;101-999
+REST1976.2;Calça Básica com Cós de Elástico;quadril;0-92;93-98;99-106;107-114;115-999
+REST1975;Blusa Básica com Mangas Assimétricas;busto;0-84;85-89;90-94;95-100;101-999
+REST1966;Blusa Ombro Só Listrada;busto;0-84;85-89;90-94;95-100;101-999
+REST1963;Jaqueta Transpassada com Faixa;busto;;0-89;90-94;95-999;
+REST1962;Jaqueta Dupla Face;busto;;0-89;90-94;95-999;
+REST1953;Vestido Longo de Malha;busto;0-84;85-89;90-94;95-999;
+REST1951;Blusa de Malha com Nó Lateral;busto;0-84;85-89;90-94;95-100;101-999
+REST1949;Short com Lenço;cintura;0-66;67-73;74-80;81-88;89-999
+REST1948;Camisa sem Manga;busto;0-84;85-89;90-94;95-999;
+REST1947;Calça Barrel;cintura;0-66;67-73;74-80;81-999;
+REST1942;Vestido Midi com Sobreposição;busto;0-84;85-89;90-94;95-100;101-999
+REST1940;Macacão com Botões Dourados;busto;0-84;85-89;90-94;95-100;101-999
+REST1938;Top de Vichy com Lastex;busto;0-84;85-89;90-94;95-999;
+REST1933;Colete com Faixa;busto;0-84;85-89;90-94;95-100;101-999
+REST1925;Blusa Fluída Assimétrica;busto;0-84;85-89;90-94;95-999;
+REST1886;Jaqueta Gola Alta;busto;0-84;85-89;90-94;95-100;101-999
+REST1885;Top Corselet com Detalhes Frontal;busto;0-84;85-89;90-94;95-999;
