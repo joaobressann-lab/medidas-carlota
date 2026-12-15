@@ -1346,3 +1346,6 @@ CV272766.1;Top de Brilho;busto;0-84;85-89;90-94;95-100;101-999
 CV272796;Regata Básica com Brilhos;busto;0-84;85-89;90-94;95-100;101-999
 CV272797.1;Blusa de Alça com Pontas;busto;0-84;85-89;90-94;95-100;101-999
 REST2160;Bata com Amarração;busto;0-84;85-89;90-94;95-100;101-108
+REST1958.1;Blusa Tomara que Caia Lisa;busto;0-84;85-89;90-94;95-999;
+REST1958.2;Calça Reta Clássica;cintura;0-66;67-73;74-80;81-999;
+REST1958.2;Calça Reta Clássica;quadril;0-92;93-98;99-106;107-999;
